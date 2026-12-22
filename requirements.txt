@@ -1,0 +1,6 @@
+PyMuPDF
+streamlit
+pandas
+pypdf
+scikit-learn
+reportlab
